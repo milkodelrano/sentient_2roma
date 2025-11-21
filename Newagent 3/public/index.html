@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Sentient Agent v2 - AI-powered chat interface with beautiful glassmorphism design" />
+    <meta name="keywords" content="AI, chat, agent, sentient, artificial intelligence" />
+    <meta name="author" content="Ransen" />
+    <meta property="og:title" content="Sentient Agent v2 — What's on your mind today?" />
+    <meta property="og:description" content="AI-powered chat interface with beautiful glassmorphism design" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#5AB9FF" />
+    
+    <!-- Security headers -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta http-equiv="X-Frame-Options" content="DENY" />
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block" />
+    
+    <title>Sentient Agent v2 — What's on your mind today?</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="logo.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="logo.svg" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">Sentient Agent v2</div>
+      <div class="actions">
+        <a class="upgrade" href="#">More info</a>
+        <button class="icon-btn" aria-label="Меню">
+          <span class="dot"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="hero">
+      <h1 class="title">What's on your mind today?</h1>
+
+      <div class="search-wrap" id="search">
+        <input id="user-input" class="search-input" type="text" placeholder="Ask something..." />
+        <div class="controls">
+          <button class="control-btn" id="send-btn" aria-label="Надіслати">
+            <span class="hex"></span>
+          </button>
+          <button class="control-btn" id="health-btn" aria-label="Перевірити стан">
+            <span class="mic"></span>
+          </button>
+        </div>
+      </div>
+      <div id="response" class="response hidden" aria-live="polite"></div>
+    </main>
+
+    <footer class="footer">
+    </footer>
+    
+    <!-- Glass About Modal -->
+    <div id="about-overlay" class="glass-overlay hidden" aria-hidden="true"></div>
+    <div id="about-modal" class="glass-modal hidden" role="dialog" aria-modal="true" aria-labelledby="about-title">
+      <button id="about-close" class="glass-close" aria-label="Закрити"></button>
+      <h2 id="about-title" class="glass-title">About this agent</h2>
+      <p class="glass-text">This agent created based on Roma v2 framework, developed by Sentient and includes all the latest information about Sentient and beyond.</p>
+      <p class="glass-meta">Created by <strong>Ransen</strong></p>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+  </html>
+
+
